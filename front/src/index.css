@@ -1,0 +1,141 @@
+/* ── CSS Variables ─────────────────────────────── */
+:root {
+  --color-bg:          #f0f4f8;
+  --color-bg-card:     #ffffff;
+  --color-sidebar:     #0d1f3c;
+  --color-sidebar-hover: #163a6e;
+  --color-header:      #0a1628;
+  --color-primary:     #1d4e8f;
+  --color-primary-light: #e8f0fd;
+  --color-gold:        #c8a84b;
+  --color-text:        #1a2332;
+  --color-text-muted:  #64748b;
+  --color-border:      #e2e8f0;
+  --color-success:     #10b981;
+  --color-warning:     #f59e0b;
+  --color-danger:      #ef4444;
+  --radius-sm:         6px;
+  --radius-md:         10px;
+  --radius-lg:         16px;
+  --shadow-sm:         0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.05);
+  --shadow-md:         0 4px 12px rgba(0,0,0,.10), 0 2px 4px rgba(0,0,0,.06);
+  --shadow-lg:         0 10px 25px rgba(0,0,0,.12), 0 4px 8px rgba(0,0,0,.06);
+  --transition:        all .18s ease;
+}
+
+/* ── Reset ─────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  color: var(--color-text);
+  background: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Layout ─────────────────────────────────────── */
+.ant-layout { background: var(--color-bg) !important; }
+.ant-layout-content { background: transparent !important; }
+
+/* ── Sider ──────────────────────────────────────── */
+.ant-layout-sider { box-shadow: 2px 0 12px rgba(0,0,0,.15); }
+.ant-layout-sider .ant-menu-item {
+  border-radius: var(--radius-sm) !important;
+  margin: 2px 10px !important;
+  width: calc(100% - 20px) !important;
+  transition: var(--transition) !important;
+}
+.ant-layout-sider .ant-menu-item:hover { background: var(--color-sidebar-hover) !important; }
+.ant-layout-sider .ant-menu-item-selected { background: var(--color-primary) !important; }
+.ant-menu-inline-collapsed .ant-menu-item { margin: 2px 6px !important; }
+
+/* ── Cards ──────────────────────────────────────── */
+.ant-card {
+  border-radius: var(--radius-md) !important;
+  border: 1px solid var(--color-border) !important;
+  box-shadow: var(--shadow-sm) !important;
+  transition: var(--transition) !important;
+}
+.ant-card:hover { box-shadow: var(--shadow-md) !important; }
+.ant-card-head {
+  border-bottom: 1px solid var(--color-border) !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+}
+
+/* ── Stat Cards (hover lift) ────────────────────── */
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg) !important;
+}
+
+/* ── Table ──────────────────────────────────────── */
+.ant-table-wrapper { border-radius: var(--radius-md) !important; overflow: hidden; }
+.ant-table-thead > tr > th {
+  background: #f8fafc !important;
+  font-weight: 600 !important;
+  font-size: 12px !important;
+  text-transform: uppercase !important;
+  letter-spacing: .04em !important;
+  color: var(--color-text-muted) !important;
+  border-bottom: 2px solid var(--color-border) !important;
+}
+.ant-table-tbody > tr {
+  transition: var(--transition) !important;
+  cursor: pointer;
+}
+.ant-table-tbody > tr:hover > td { background: #f0f4f8 !important; }
+.ant-table-tbody > tr > td { border-bottom: 1px solid #f1f5f9 !important; }
+
+/* ── Buttons ─────────────────────────────────────── */
+.ant-btn { border-radius: var(--radius-sm) !important; font-weight: 500 !important; }
+.ant-btn-primary {
+  background: var(--color-primary) !important;
+  border-color: var(--color-primary) !important;
+}
+.ant-btn-primary:hover {
+  background: #1a4480 !important;
+  border-color: #1a4480 !important;
+}
+
+/* ── Inputs ─────────────────────────────────────── */
+.ant-input, .ant-input-password, .ant-select-selector,
+.ant-picker { border-radius: var(--radius-sm) !important; }
+.ant-input:focus, .ant-input-focused,
+.ant-select-focused .ant-select-selector {
+  box-shadow: 0 0 0 3px rgba(29,78,143,.15) !important;
+}
+
+/* ── Tags / Badges ───────────────────────────────── */
+.ant-tag { border-radius: 20px !important; font-weight: 500 !important; font-size: 12px !important; }
+
+/* ── Progress ───────────────────────────────────── */
+.ant-progress-line { margin-bottom: 0 !important; }
+
+/* ── Modal ──────────────────────────────────────── */
+.ant-modal-content { border-radius: var(--radius-lg) !important; }
+.ant-modal-header { border-radius: var(--radius-lg) var(--radius-lg) 0 0 !important; }
+
+/* ── Skeleton ───────────────────────────────────── */
+.ant-skeleton-element { width: 100% !important; }
+
+/* ── Form ───────────────────────────────────────── */
+.ant-form-item-label > label { font-weight: 500 !important; color: var(--color-text) !important; }
+
+/* ── Scrollbar ──────────────────────────────────── */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #c0cbd8; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+/* ── Responsive helpers ─────────────────────────── */
+@media (max-width: 768px) {
+  .hide-mobile { display: none !important; }
+  .ant-card-head-title { font-size: 13px !important; }
+}
+@media (min-width: 769px) {
+  .hide-desktop { display: none !important; }
+}

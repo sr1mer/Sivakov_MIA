@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker-compose up *)",
+      "Bash(docker compose *)",
+      "Bash(docker exec sivakov-backend-1 *)",
+      "Bash(docker exec *)",
+      "Bash(docker network *)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); [print\\(n['Name'], n['IPv4Address']\\) for n in d[0]['Containers'].values\\(\\)]\")",
+      "Bash(curl -s http://localhost:8001/health)",
+      "Bash(curl -s http://localhost:8001/docs)",
+      "Bash(curl *)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(f'total={d[\\\\\"total\\\\\"]}, case_number={d[\\\\\"items\\\\\"][0][\\\\\"case_number\\\\\"]}, status={d[\\\\\"items\\\\\"][0][\\\\\"status\\\\\"]}'\\)\")",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\('token type:', d.get\\('token_type'\\), '| expires_in:', d.get\\('expires_in'\\)\\)\")",
+      "Bash(python3 -m json.tool)",
+      "Bash(python3 -c ' *)",
+      "Bash(sudo ss -tlnp)",
+      "Bash(docker stop *)",
+      "Bash(docker volume *)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); paths=[p for p in d['paths'] if 'login' in p or 'auth' in p]; print\\(paths\\)\")",
+      "Bash(node *)",
+      "Bash(python -m py_compile app/modules/family/models.py app/modules/family/schemas.py app/modules/family/router.py app/main.py alembic/env.py alembic/versions/0006_family_uploads.py)",
+      "Bash(python3 -m py_compile app/modules/family/models.py app/modules/family/schemas.py app/modules/family/router.py app/main.py alembic/env.py alembic/versions/0006_family_uploads.py)",
+      "Bash(PYTHONDONTWRITEBYTECODE=1 python3 -c ' *)",
+      "Bash(PYTHONDONTWRITEBYTECODE=1 python3 *)",
+      "Bash(npx tsc *)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(list\\(d.keys\\(\\)\\)[:8]\\); print\\('case_id:', d.get\\('case_id','n/a'\\)\\)\")"
+    ]
+  }
+}
